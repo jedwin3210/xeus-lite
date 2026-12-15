@@ -5,5 +5,7 @@ dependencies:
   - python
   - pip
   - jupyter_server
-  - jupyterlite-core >=0.6
-  - jupyterlite-xeus >=4
+  - jupyterlite-core >=0.9
+  - jupyterlite-xeus >=7.1.2
+  - jupyter-builder >=1.4
+  - nodejs >=24
