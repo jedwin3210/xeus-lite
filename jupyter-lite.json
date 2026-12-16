@@ -4,6 +4,7 @@
     "persist": {
       "backends": [
         "google-drive",
+        "github",
         "exosphere",
         "jetstream",
         "local-folder"
@@ -12,6 +13,11 @@
       "privacy": "https://jedwin3210.github.io/xeus-lite/privacy.html",
       "google-drive": {
         "clientId": "278529570859-nqgub7rn2srgpfad0cm00ht7f0lljg3l.apps.googleusercontent.com"
+      },
+      "github": {
+        "clientId": "Iv23lioi3UXrjcz3aDct",
+        "appSlug": "jupyterlite-persist",
+        "relay": "https://jupyterlite-persist-github.jedwin3210.workers.dev"
       }
     }
   }
