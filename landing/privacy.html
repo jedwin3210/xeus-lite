@@ -32,7 +32,7 @@
   <h2>Information the site accesses from Google</h2>
   <p>If you choose Google Drive, the site asks Google for one permission, <code>drive.file</code>. With it the site can access only files it creates or that you open with it. It cannot see any other files in your Drive. Using that permission, the site accesses:</p>
   <ul>
-    <li>the notebooks and other files you save, in one Drive folder named “Data8”, including their names, contents and modification times;</li>
+    <li>the notebooks and other files you save, in one Drive folder the site creates (named “Data8” unless you rename it), including their names, contents and modification times;</li>
     <li>your Google account email address, read from Google Drive’s account information.</li>
   </ul>
 
@@ -40,7 +40,8 @@
   <ul>
     <li>Your files are used only to save, open, list, rename and delete your work in that folder, when you ask the site to.</li>
     <li>Your email address is shown to you so you can tell which account you are saving to, and is used to suggest that account the next time you sign in.</li>
-    <li>The site also saves two small settings files in a hidden <code>.persist</code> folder inside your Data8 folder: the address of this site, and fingerprints of course files you have edited so it can tell you when the course updates them. They contain none of your work.</li>
+    <li>The site adds a hidden label to that folder so it can find it again after you rename or move it.</li>
+    <li>The site also saves two small settings files in a hidden <code>.persist</code> folder inside that folder: the address of this site, and fingerprints of course files you have edited so it can tell you when the course updates them. They contain none of your work.</li>
   </ul>
 
   <h2>Storage and protection</h2>
@@ -64,7 +65,7 @@
   <ul>
     <li>We retain nothing, because we never receive your data.</li>
     <li>To sign out and remove the site’s access, open the save-location menu at the top right of the notebook page and choose “Disconnect” (or “Stop using Google Drive”). This revokes the Google token and clears your email address from the browser. You can also remove access at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
-    <li>To delete your work, delete the Data8 folder in your Google Drive.</li>
+    <li>To delete your work, delete that folder in your Google Drive.</li>
     <li>To remove everything the site keeps in your browser, clear this site’s data in your browser settings.</li>
   </ul>
 
