@@ -2,8 +2,13 @@
   "jupyter-lite-schema-version": 0,
   "jupyter-config-data": {
     "persist": {
-      "backends": ["exosphere", "jetstream", "local-folder"],
-      "folder": "Data8"
+      "backends": [
+        "exosphere",
+        "jetstream",
+        "local-folder"
+      ],
+      "folder": "Data8",
+      "privacy": "https://jedwin3210.github.io/xeus-lite/privacy.html"
     }
   }
 }
