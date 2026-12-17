@@ -7,5 +7,6 @@ dependencies:
   - jupyter_server
   - jupyterlite-core >=0.9
   - jupyterlite-xeus >=7.1.2
+  - jupyterlab-filesystem-access >=0.8
   - jupyter-builder >=1.4
   - nodejs >=24

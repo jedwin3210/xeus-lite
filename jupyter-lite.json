@@ -10,6 +10,7 @@
         "local-folder"
       ],
       "folder": "Data8",
+      "copyCourse": true,
       "privacy": "https://jedwin3210.github.io/xeus-lite/privacy.html",
       "google-drive": {
         "clientId": "278529570859-nqgub7rn2srgpfad0cm00ht7f0lljg3l.apps.googleusercontent.com"
